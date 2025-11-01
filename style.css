@@ -1,0 +1,36 @@
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.hero {
+  height: 90vh;
+  background: linear-gradient(to right, rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1400&q=80')
+              center/cover no-repeat;
+}
+
+
+#produits h2 {
+  font-weight: bold;
+}
+
+.card img {
+  object-fit: cover;
+  height: 200px;
+}
+
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+  .card {
+    margin-bottom: 20px;
+  }
+}
